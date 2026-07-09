@@ -1,0 +1,86 @@
+2026-07-05 20:57:57,116 - INFO - Calling DeepSeek with prompt: HI
+2026-07-05 20:57:57,117 - INFO - Calling OpenAI with prompt: HI
+2026-07-05 20:57:57,119 - INFO - Calling Google Gemma/Gemini with prompt: HI
+2026-07-05 20:57:57,121 - INFO - Gemma request to https://integrate.api.nvidia.com/v1/chat/completions with model google/diffusiongemma-26b-a4b-it
+2026-07-05 20:57:57,729 - INFO - DeepSeek request to https://integrate.api.nvidia.com/v1 with model deepseek-ai/deepseek-v4-pro
+2026-07-05 20:57:58,607 - INFO - Google Gemma/Gemini completed in 1.49s
+2026-07-05 20:57:58,639 - INFO - OpenAI request to https://integrate.api.nvidia.com/v1 with model openai/gpt-oss-120b
+2026-07-05 20:58:00,347 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-05 20:58:00,410 - INFO - OpenAI completed in 3.29s
+2026-07-05 20:58:24,930 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-05 20:58:24,935 - INFO - DeepSeek completed in 27.82s
+2026-07-05 20:59:32,559 - INFO - Calling DeepSeek with prompt: What is quantum computing
+2026-07-05 20:59:32,560 - INFO - Calling OpenAI with prompt: What is quantum computing
+2026-07-05 20:59:32,562 - INFO - Calling Google Gemma/Gemini with prompt: What is quantum computing
+2026-07-05 20:59:32,563 - INFO - Gemma request to https://integrate.api.nvidia.com/v1/chat/completions with model google/diffusiongemma-26b-a4b-it
+2026-07-05 20:59:33,166 - INFO - OpenAI request to https://integrate.api.nvidia.com/v1 with model openai/gpt-oss-120b
+2026-07-05 20:59:33,174 - INFO - DeepSeek request to https://integrate.api.nvidia.com/v1 with model deepseek-ai/deepseek-v4-pro
+2026-07-05 20:59:36,212 - INFO - Google Gemma/Gemini completed in 3.65s
+2026-07-05 21:02:17,311 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-05 21:02:17,315 - INFO - DeepSeek completed in 164.76s
+2026-07-05 21:04:35,494 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 504 Gateway Timeout"
+2026-07-05 21:04:35,498 - INFO - Retrying request to /chat/completions in 0.459706 seconds
+2026-07-05 21:06:21,232 - INFO - Calling DeepSeek with prompt: Hi
+2026-07-05 21:06:21,233 - INFO - Calling OpenAI with prompt: Hi
+2026-07-05 21:06:21,236 - INFO - Calling Google Gemma/Gemini with prompt: Hi
+2026-07-05 21:06:21,237 - INFO - Gemma request to https://integrate.api.nvidia.com/v1/chat/completions with model google/diffusiongemma-26b-a4b-it
+2026-07-05 21:06:21,837 - INFO - OpenAI request to https://integrate.api.nvidia.com/v1 with model openai/gpt-oss-120b
+2026-07-05 21:06:21,855 - INFO - DeepSeek request to https://integrate.api.nvidia.com/v1 with model deepseek-ai/deepseek-v4-pro
+2026-07-05 21:06:22,739 - INFO - Google Gemma/Gemini completed in 1.50s
+2026-07-05 21:06:30,168 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-05 21:06:30,171 - INFO - OpenAI completed in 8.94s
+2026-07-05 21:07:09,276 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-05 21:07:09,279 - INFO - DeepSeek completed in 48.05s
+2026-07-05 21:09:31,220 - INFO - Calling DeepSeek with prompt: claude computing
+2026-07-05 21:09:31,221 - INFO - Calling OpenAI with prompt: claude computing
+2026-07-05 21:09:31,223 - INFO - Calling Google Gemma/Gemini with prompt: claude computing
+2026-07-05 21:09:31,224 - INFO - Gemma request to https://integrate.api.nvidia.com/v1/chat/completions with model google/diffusiongemma-26b-a4b-it
+2026-07-05 21:09:31,770 - INFO - OpenAI request to https://integrate.api.nvidia.com/v1 with model openai/gpt-oss-120b
+2026-07-05 21:09:31,795 - INFO - DeepSeek request to https://integrate.api.nvidia.com/v1 with model deepseek-ai/deepseek-v4-pro
+2026-07-05 21:09:33,067 - INFO - Google Gemma/Gemini completed in 1.84s
+2026-07-05 21:09:34,659 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-05 21:09:34,664 - INFO - OpenAI completed in 3.44s
+2026-07-05 21:09:38,021 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 504 Gateway Timeout"
+2026-07-05 21:09:38,022 - INFO - Retrying request to /chat/completions in 0.795713 seconds
+2026-07-05 21:09:54,868 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-05 21:09:54,873 - INFO - DeepSeek completed in 23.65s
+2026-07-05 21:14:40,875 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 504 Gateway Timeout"
+2026-07-05 21:14:40,877 - ERROR - Error executing OpenAI
+Traceback (most recent call last):
+  File "D:\Gopal-Data\Gopal\DATA-Science-AI\AI-ProjectIITPatna\src\app.py", line 46, in run_model
+    result = fn(prompt)
+  File "D:\Gopal-Data\Gopal\DATA-Science-AI\AI-ProjectIITPatna\src\openAI.py", line 24, in get_openai_response
+    completion = client.chat.completions.create(
+        model=model_name,
+    ...<4 lines>...
+        stream=False,
+    )
+  File "D:\Gopal-Data\Gopal\DATA-Science-AI\AI-ProjectIITPatna\venv\Lib\site-packages\openai\_utils\_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "D:\Gopal-Data\Gopal\DATA-Science-AI\AI-ProjectIITPatna\venv\Lib\site-packages\openai\resources\chat\completions\completions.py", line 1251, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<52 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Gopal-Data\Gopal\DATA-Science-AI\AI-ProjectIITPatna\venv\Lib\site-packages\openai\_base_client.py", line 1332, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Gopal-Data\Gopal\DATA-Science-AI\AI-ProjectIITPatna\venv\Lib\site-packages\openai\_base_client.py", line 1105, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.InternalServerError: Error code: 504
+2026-07-05 21:15:44,724 - INFO - Calling DeepSeek with prompt: Admission process for IIT Patna 
+2026-07-05 21:15:44,726 - INFO - Calling OpenAI with prompt: Admission process for IIT Patna 
+2026-07-05 21:15:44,728 - INFO - Calling Google Gemma/Gemini with prompt: Admission process for IIT Patna 
+2026-07-05 21:15:44,729 - INFO - Gemma request to https://integrate.api.nvidia.com/v1/chat/completions with model google/diffusiongemma-26b-a4b-it
+2026-07-05 21:15:45,449 - INFO - OpenAI request to https://integrate.api.nvidia.com/v1 with model openai/gpt-oss-120b
+2026-07-05 21:15:45,465 - INFO - DeepSeek request to https://integrate.api.nvidia.com/v1 with model deepseek-ai/deepseek-v4-pro
+2026-07-05 21:15:47,703 - INFO - Google Gemma/Gemini completed in 2.97s
+2026-07-05 21:16:20,443 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-05 21:16:20,617 - INFO - OpenAI completed in 35.89s
+2026-07-05 21:17:24,406 - INFO - HTTP Request: POST https://integrate.api.nvidia.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-05 21:17:24,411 - INFO - DeepSeek completed in 99.69s
